@@ -3,6 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
+  "homepage": "https://fivetran-narenbhandary.github.io/fivetran-insider-program",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
